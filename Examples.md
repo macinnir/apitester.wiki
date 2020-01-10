@@ -1,6 +1,3 @@
-```
-## Usage 
-
 Below are examples of tests and helper functions you can create to test all the things. 
 
 Note that models and request/response types (included at `{myproject}/models` and `{myproject}/utils`) need to be provided. 
